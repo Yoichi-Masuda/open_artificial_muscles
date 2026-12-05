@@ -1,6 +1,7 @@
 ## マッキベン型人工筋肉　
 
 [こちらのサイト](https://ishikawa-lab.sakura.ne.jp/yoichi/muscle_recipe)で公開しているマッキベン型人工筋肉（通称：Y式マッキベン）のレシピと３Dプリントファイルを公開しています．
+
 本人工筋の詳細な性能については，[論文](https://www.sciencedirect.com/science/article/pii/S2468067226000842)を参照してください．
 
 径のラインナップは3種類あり，上記サイト内や動画で説明しているのは，外径が9mmの一番大きいものについてです．
